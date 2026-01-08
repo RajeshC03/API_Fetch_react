@@ -1,0 +1,48 @@
+.images-block{
+    border: 2px solid red;
+    padding:20px;
+    margin:auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: space-evenly;
+    
+}
+
+.image-card{
+    border:2px solid black;
+    width: 250px;
+    height:400px;
+}
+
+img{
+    width: 100%;
+}
+
+p{
+    border: 1px solid black;
+    text-align: center;
+    margin-top: 36px;
+    font-weight: 700;
+}
+
+.loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    margin:30px auto;
+    }
+
+    @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+    } 
